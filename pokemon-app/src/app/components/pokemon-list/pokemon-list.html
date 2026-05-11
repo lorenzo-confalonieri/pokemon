@@ -1,0 +1,9 @@
+<div class="container">
+  <button (click)="torna()">← Torna ai tipi</button>
+  <h2>Tipo: {{ tipo | uppercase }}</h2>
+  <div class="griglia">
+    <div class="card" *ngFor="let p of lista" (click)="vai(p.pokemon.name)">
+      {{ p.pokemon.name | titlecase }}
+    </div>
+  </div>
+</div>

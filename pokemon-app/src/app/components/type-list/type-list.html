@@ -1,0 +1,11 @@
+<div class="container">
+  <h1>Scegli un tipo di Pokémon</h1>
+  <p>Tipi caricati: {{ types.length }}</p>
+  <div class="griglia">
+    @for (t of types; track t.name) {
+      <div class="card" (click)="vai(t.name)">
+        {{ t.name | uppercase }}
+      </div>
+    }
+  </div>
+</div>

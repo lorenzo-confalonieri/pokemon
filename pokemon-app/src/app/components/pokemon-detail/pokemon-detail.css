@@ -1,0 +1,9 @@
+.container { max-width: 600px; margin: 40px auto; font-family: sans-serif; padding: 0 20px; }
+button { background: #457b9d; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; margin-bottom: 20px; }
+.card { background: white; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); padding: 30px; text-align: center; }
+.card img { width: 180px; height: 180px; }
+.badge { background: #e63946; color: white; padding: 4px 10px; border-radius: 20px; margin: 0 4px; font-size: 0.85rem; }
+.stat-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; }
+.stat-name { width: 130px; text-align: right; font-size: 0.85rem; text-transform: capitalize; }
+.stat-bar { flex: 1; background: #eee; border-radius: 10px; height: 12px; overflow: hidden; }
+.fill { background: #e63946; height: 100%; border-radius: 10px; }
